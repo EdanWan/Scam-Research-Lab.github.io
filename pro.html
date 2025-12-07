@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>我的防禦裝備工具站</title>
+    <style>
+        /* 全局样式重置与基础设置 */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: "Microsoft JhengHei", "SimHei", "PingFang SC", sans-serif;
+            line-height: 1.8;
+            color: #333;
+            background-color: #f8f9fa;
+            padding: 2rem;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        /* 标题样式 */
+        h1 {
+            color: #2c3e50;
+            text-align: center;
+            margin-bottom: 2rem;
+            font-size: 2.2rem;
+            border-bottom: 3px solid #3498db;
+            padding-bottom: 1rem;
+        }
+
+        h3 {
+            color: #e74c3c;
+            text-align: center;
+            margin: 2.5rem 0 2rem;
+            font-size: 1.5rem;
+            background-color: #fff3cd;
+            padding: 1rem;
+            border-radius: 8px;
+            border-left: 5px solid #ffc107;
+        }
+
+        /* 列表样式 */
+        ul {
+            list-style: none;
+            padding-left: 0;
+        }
+
+        .main-list {
+            background-color: #ffffff;
+            border-radius: 10px;
+            box-shadow: 0 2px 15px rgba(0, 0, 0, 0.05);
+            overflow: hidden;
+        }
+
+        .main-list > li {
+            border-bottom: 1px solid #e9ecef;
+            padding: 1.5rem 2rem;
+        }
+
+        .main-list > li:last-child {
+            border-bottom: none;
+        }
+
+        .main-list > li > span {
+            font-size: 1.3rem;
+            font-weight: bold;
+            color: #3498db;
+            display: block;
+            margin-bottom: 1rem;
+        }
+
+        .sub-list {
+            padding-left: 1.5rem;
+        }
+
+        .sub-list > li {
+            margin-bottom: 1rem;
+            padding-left: 1.8rem;
+            position: relative;
+        }
+
+        .sub-list > li::before {
+            content: "🔒";
+            position: absolute;
+            left: 0;
+            top: 0.2rem;
+        }
+
+        /* 链接按钮样式 */
+        .link-group {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1rem;
+            justify-content: center;
+            margin-top: 2rem;
+        }
+
+        .link-btn {
+            display: inline-block;
+            padding: 0.8rem 2rem;
+            background-color: #2980b9;
+            color: white;
+            text-decoration: none;
+            border-radius: 50px;
+            font-size: 1.1rem;
+            transition: all 0.3s ease;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+        }
+
+        .link-btn:hover {
+            background-color: #1abc9c;
+            transform: translateY(-2px);
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+        }
+
+        /* 响应式设计 */
+        @media (max-width: 768px) {
+            body {
+                padding: 1rem;
+            }
+
+            h1 {
+                font-size: 1.8rem;
+            }
+
+            h3 {
+                font-size: 1.2rem;
+                padding: 0.8rem;
+            }
+
+            .main-list > li {
+                padding: 1rem 1.5rem;
+            }
+
+            .main-list > li > span {
+                font-size: 1.1rem;
+            }
+
+            .link-btn {
+                padding: 0.7rem 1.5rem;
+                font-size: 1rem;
+                width: 100%;
+                text-align: center;
+            }
+        }
+    </style>
+</head>
+<body>
+    <h1>「我的防禦裝備」工具站</h1>
+
+    <ul class="main-list">
+        <li>
+            <span>開啟全方位防護工具</span>
+            <ul class="sub-list">
+                <li>
+                    安裝國家反詐中心 APP，並打開全部許可權（來電 / 短信監測、應用風險檢測）。定期使用 “APP 自檢” 功能，掃描手機中是否存在涉詐惡意軟體。
+                </li>
+                <li>
+                    保存反詐預警專線96110，接到這個號碼來電時務必立刻接聽 —— 這是警方針對你可能遭遇的詐騙發出的預警提醒。
+                </li>
+            </ul>
+        </li>
+        <li>
+            <span>封堵詐騙常見入口</span>
+            <ul class="sub-list">
+                <li>
+                    不點擊短信、微信、郵件裡的未知連結，尤其是標注 “退款”“中獎”“航班改簽” 的內容，這些大多是釣魚連結。
+                </li>
+                <li>
+                    不向任何人透露短信驗證碼、銀行卡密碼、支付密碼，哪怕對方自稱 “客服”“員警”“銀行工作人員”。
+                </li>
+            </ul>
+        </li>
+        <li>
+            <span>守住轉帳核心防線</span>
+            <ul class="sub-list">
+                <li>
+                    凡是要求轉帳到 “安全帳戶”“監管帳戶” 的，一律拒絕 —— 官方機構不存在所謂安全帳戶。
+                </li>
+                <li>
+                    遇到領導、親友線上要求轉帳的，務必通過電話、視頻當面核實身份，切勿輕信文字消息。
+                </li>
+            </ul>
+        </li>
+    </ul>
+
+    <h3>不輕信、不轉賬，防騙牢記心上</h3>
+
+    <div class="link-group">
+        <a href="file:///C:/Users/youdu/OneDrive/Desktop/Com/mon.html" class="link-btn">前往詐騙研究室</a>
+        <a href="file:///C:/Users/youdu/OneDrive/Desktop/Com/index.html" class="link-btn">前往首頁</a>
+    </div>
+</body>
+</html>

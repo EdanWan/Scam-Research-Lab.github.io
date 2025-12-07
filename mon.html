@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>詐騙研究室資料庫</title>
+    <style>
+        /* 全局样式重置 */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: "Microsoft JhengHei", "SimHei", sans-serif;
+            line-height: 1.6;
+            padding: 20px;
+            background-color: #f5f5f5;
+        }
+
+        h1 {
+            text-align: center;
+            color: #333;
+            margin-bottom: 20px;
+            font-size: 2.5em;
+        }
+
+        h2.b {
+            text-align: center;
+            color: #444;
+            margin-bottom: 30px;
+            font-size: 2em;
+            border-bottom: 2px solid #ccc;
+            padding-bottom: 10px;
+        }
+
+        h2 {
+            color: #444;
+            margin: 30px 0 20px;
+            font-size: 1.8em;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: separate;
+            border-spacing: 5px;
+            margin-bottom: 30px;
+            background-color: white;
+            padding: 15px;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        td {
+            vertical-align: top;
+            padding: 10px;
+            border-radius: 5px;
+            background-color: #f9f9f9;
+        }
+
+        td img {
+            border-radius: 5px;
+            margin: 10px 0;
+        }
+
+        td p {
+            margin: 5px 0;
+        }
+
+        td.c {
+            text-align: center;
+        }
+
+        a {
+            color: #0066cc;
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+        h3 a {
+            font-size: 1.2em;
+        }
+
+        /* 响应式设计 */
+        @media (max-width: 768px) {
+            table {
+                display: block;
+                overflow-x: auto;
+            }
+            
+            h1 {
+                font-size: 2em;
+            }
+            
+            h2 {
+                font-size: 1.5em;
+            }
+            
+            td img {
+                width: 120px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <h1>「詐騙研究室」資料庫</h1>
+    
+    <h2 class="b">詐騙圖鑑</h2>
+    
+    <table>
+        <tr>
+            <td align="middle"><p>電信詐騙獸</p></td>
+            <td align="middle"><p>網絡釣魚怪</p></td>
+            <td align="middle"><p>假網購鬼</p></td>
+        </tr>
+        <tr>
+            <td align="middle">
+                <img src="https://p3-flow-imagex-sign.byteimg.com/tos-cn-i-a9rns2rl98/rc_gen_image/3bcc890da9bb41d593a4f8712d009b09preview.jpeg~tplv-a9rns2rl98-downsize_watermark_1_5.png?rcl=20251110181554E7013C42F9053C888355&rk3s=8e244e95&rrcfp=827586d3&x-expires=2078129773&x-signature=ECPySWkhkvNyhWUhn7dltgtrvXw%3D" width="150">
+            </td>
+            <td align="middle">
+                <img src="https://p9-flow-imagex-sign.byteimg.com/tos-cn-i-a9rns2rl98/rc_gen_image/f7481ee01d1f48488009872c816c8f86preview.jpeg~tplv-a9rns2rl98-downsize_watermark_1_5.png?rcl=20251110182028290F8803BAB0DB0BFBAE&rk3s=8e244e95&rrcfp=827586d3&x-expires=2078130047&x-signature=UwT0P7wBnzoGOLLKo8aQai8VU9o%3D" width="150">
+            </td>
+            <td align="middle">
+                <img src="https://p3-flow-imagex-sign.byteimg.com/tos-cn-i-a9rns2rl98/rc_gen_image/e4867e9bcfb14eebaced8cc830891450preview.jpeg~tplv-a9rns2rl98-downsize_watermark_1_5.png?rcl=202511101822149CC52D2787F2C9811599&rk3s=8e244e95&rrcfp=827586d3&x-expires=2078130153&x-signature=2c1tjatMB1a%2BJALlT3Tke54Kors%3D" width="150">
+            </td>
+        </tr>
+        <tr>
+            <td align="middle">危險等級：4</td>
+            <td align="middle">危險等級：5</td>
+            <td align="middle">危險等級：3</td>
+        </tr>
+        <tr>
+            <td align="middle">
+                攻擊方式:權威偽裝,<br>
+                <p>冒充政府機關</p>
+            </td>
+            <td align="middle">
+                攻擊方式:環境偽造<br>
+                <p>連結指向一個與官網幾乎<br>一模一樣的山寨網站</p>
+            </td>
+            <td align="middle">
+                攻擊方式:限定攻擊<br>
+                <p>以「最後一件」等話術，<br>讓你來不及思考。</p>
+            </td>
+        </tr>
+        <tr>
+            <td align="middle">冷靜光環 (識破權威)</td>
+            <td align="middle">連結透視眼</td>
+            <td align="middle">鑑定術 (查驗信譽)</td>
+        </tr>
+        <tr>
+            <td align="middle">應對方法:謹記國家絕不會<br>透過電話辦案</td>
+            <td align="middle">應對方法:收到連結絕不直接點擊</td>
+            <td align="middle">
+                <div>應對方法:堅持看商家信譽、</div>歷史評價、是否為新店
+            </td>
+        </tr>
+    </table>
+    
+    <h2>真實案例</h2>
+    
+    <table>
+        <tr>
+            <td class="c">
+                <h3>
+                    <a href="https://peace.tsinghua.edu.cn/info/1022/1419.htm">電信詐騙</a>
+                </h3>
+            </td>
+            <td class="c">
+                <h3>
+                    <a href="https://www.checkpoint.com/tw/cyber-hub/threat-prevention/what-is-phishing/the-top-5-phishing-scams-of-all-times/">網絡釣魚</a>
+                </h3>
+            </td>
+            <td class="c">
+                <h3>
+                    <a href="https://www.police.gov.hk/offbeat120/scam/common-online-investment-scams.html">假網購</a>
+                </h3>
+            </td>
+        </tr>
+    </table>
+    
+    <h2>
+        <a href="file:///C:/Users/youdu/OneDrive/Desktop/Com/pro.html">前往防禦裝備工具站</a>
+    </h2>
+    
+    <h2>
+        <a href="file:///C:/Users/youdu/OneDrive/Desktop/Com/index.html">前往首頁</a>
+    </h2>
+</body>
+</html>

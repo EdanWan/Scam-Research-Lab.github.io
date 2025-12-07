@@ -1,0 +1,18 @@
+body{
+  background: url(https://images.unsplash.com/photo-1763897913733-0d228fce7b5b?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D)
+}
+h1 {
+  text-align: center;
+}
+.card{
+  background-color: (255,255,255);
+  font-display: sans-serif;
+  width: 45px;
+  padding: 50px;
+  border-radius: 10px;
+  box-shadow: 10px 14px 20px rgb(6, 69, 63);
+  opacity: 10;
+}
+h5{
+  font-size: 15px;
+}

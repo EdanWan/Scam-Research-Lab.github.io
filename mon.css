@@ -1,0 +1,30 @@
+body{
+  background: url(https://images.unsplash.com/photo-1531685250784-7569952593d2?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=1074);
+}
+.a{
+  font-size: 15px;
+}
+.b{
+  color: #335e8f;
+}
+td{
+  color: #175e36;
+}
+.circle {
+  width: 100px;
+  height: 25px;
+  border-radius:30%;
+}
+.c{
+  color: black;
+  text-align: "middle";
+}
+a{
+  color: darkblue;
+  text-decoration: none;
+}
+a:hover {
+  color: #1ac4bc;
+  text-decoration: underline;
+  font-size: 30px;
+}
